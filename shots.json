@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "query": "?shot=cover&seed=7"
+  },
+  {
+    "name": "2-broadside.jpg",
+    "query": "?shot=broadside&seed=7"
+  },
+  {
+    "name": "3-harbour.jpg",
+    "query": "?shot=harbour&seed=7"
+  },
+  {
+    "name": "4-nightwatch.jpg",
+    "query": "?shot=nightwatch&seed=7"
+  }
+]
